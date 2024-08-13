@@ -1,16 +1,14 @@
-I've revised the document to eliminate redundancy and ensure clarity. Here's a streamlined version:
-
----
-
 ### **Containerizing a Flask and Machine Learning Application with Docker**
 
 ---
 
-## **1. Setting Up the Docker Environment**
-
 ### **1.1 Account Registration**
 - **Docker Hub:** Registered an account under [mohamaduriyas](https://hub.docker.com/) for accessing and storing Docker images.
-- **LinkedIn:** Created a LinkedIn profile ([mohamaduriyas](https://www.linkedin.com/in/mohamadu-riyas/)) to build professional connections.
+- **LinkedIn:** Created a LinkedIn profile for college [mohamaduriyas](https://www.linkedin.com/in/mohamadu-riyas/) and a personal LinkedIn profile [md-riyas-s-248b1a322](https://www.linkedin.com/in/md-riyas-s-248b1a322/).
+
+---
+
+Let me know if there's anything else you'd like to adjust!
 
 ### **1.2 Installing Docker Desktop**
 - Installed Docker Desktop on the local machine for container management.
@@ -292,4 +290,3 @@ I've revised the document to eliminate redundancy and ensure clarity. Here's a s
 
 ---
 
-This revised version should be more concise and avoid repetition. Let me know if you need further adjustments!
