@@ -1,33 +1,40 @@
-1.Created the accounts.
+### "Containerizing a Flask and Machine Learning Application with Docker"
 
-2.Docker Desktop.
+## 1. Docker Setup
 
-3.Checked the version of the python(python 3)
+### 1.1 Creation of Account
+* **Docker Hub:** Created an account on Docker Hub ([mohamaduriyas](https://hub.docker.com/)).
+* **LinkedIn:** Created an account to network with professionals(([mohamaduriyas])(https://www.linkedin.com/in/mohamadu-riyas/).
 
-4.Commands for Docker
+### 1.2 Docker Desktop Installation
+* Installed Docker Desktop on the local machine.
 
-# DOCKER GENERAL COMMANDS:
+![image](https://github.com/user-attachments/assets/0635e8dc-e0a1-4774-99eb-f1e3e6e7e8ba)
 
---- 1.docker version      
-![image](https://github.com/user-attachments/assets/54eec671-dfb1-4b28-bbd8-76d3b29dd205)
+###1.3 Python Installation
+* Installed Python 3.12.5.
+* Verified installation with:
 
---- 2.docker info
+  `python --version`
 
---- 3.docker --help
+###1.4 Key Docker Commands
 
-# DOCKER REGISTORY COMMANDS
+* Check Docker Version:
 
----4.docker login   
-user name:
-pass word:
-Login Succeeded
+docker --version
 
----5. docker log out
+![image](https://github.com/user-attachments/assets/026d262c-782e-4478-b7f5-000ba2c1e8b7)
 
----6.docker search (img-name)
+System Information:
 
----7.docker images
+docker info
 
----8.docker pull nginx(name of the img) 
+![image](https://github.com/user-attachments/assets/c0c85656-4912-4caf-aaec-76bbd7819a7f)
 
----9.docker push,save,load,rmi (img_name),docker ps(container),docker ps -a,docker rm (container_ID)
+Help
+
+docker --help
+
+
+
+
